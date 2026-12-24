@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiddy Studio - Privacy Policy</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;color:#222}h1,h2{line-height:1.25}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.4rem;text-align:left;vertical-align:top}</style>
+</head>
+<body>
+<p><a href="th.html">ภาษาไทย</a></p>
+<h1>Tiddy Studio - Privacy Policy</h1>
+<p>Effective date: 2026-12-24</p>
+
+<h2>Who runs the app</h2>
+<p>Tiddy Studio is run by TIDDY STUDIO. Contact: <a href="mailto:fulaylab@gmail.com">fulaylab@gmail.com</a>. The app has no accounts and no sign-in. We do not ask for your name or email.</p>
+
+<h2>What stays on your tag and your phone</h2>
+<ul>
+<li><strong>NFC tags.</strong> When you add a link to a tag, the app writes the link onto the tag. When you scan, it reads the tag. The tag data is not sent to us or anyone else by these actions.</li>
+<li><strong>Saved on your phone.</strong> A Recent list (up to 20 items: name, link, kind, music service) and your settings (usage-data switch, Home sort, raw tag data switch, reduce motion). Deleting the app's data or the app removes them.</li>
+<li><strong>Clipboard.</strong> The app reads your clipboard only when you tap Paste. It copies to the clipboard only when you tap the copy button on raw tag data. Neither is sent anywhere.</li>
+</ul>
+
+<h2>Looking up names for links (not optional)</h2>
+<p>When you paste, share in, or scan a link, the app asks the site the link belongs to for its name so it can show "song name" or "profile name" instead of a web address. There is no switch for this. If the lookup fails or is slow, a plain name is shown. The site can see your IP address and the usual details of a web request.</p>
+<table>
+<tr><th>Link type</th><th>Who is contacted</th><th>What is sent</th></tr>
+<tr><td>Spotify song</td><td>Spotify (open.spotify.com)</td><td>The song link</td></tr>
+<tr><td>YouTube Music song or YouTube video</td><td>YouTube (www.youtube.com)</td><td>The song or video link</td></tr>
+<tr><td>Apple Music song</td><td>Apple (itunes.apple.com)</td><td>Only the number id taken from the link</td></tr>
+<tr><td>Scanned song whose music app is not on your phone</td><td>Apple (itunes.apple.com)</td><td>The song's name, to find it on Apple Music</td></tr>
+<tr><td>X, LinkedIn, YouTube, Telegram, Pinterest profile</td><td>That site itself</td><td>A request for the profile page at the link you gave</td></tr>
+<tr><td>TikTok profile or video</td><td>TikTok (www.tiktok.com)</td><td>The link</td></tr>
+<tr><td>GitHub profile</td><td>GitHub (api.github.com)</td><td>Only the user name from the link</td></tr>
+</table>
+<p>The app sets no cookies or login of its own on these requests. Only the sites in the table are asked for names; no other site is contacted for this. Each service handles the request under its own privacy policy.</p>
+
+<p>Tapping a link or a scanned song opens Spotify, your browser or another app on your phone. The app sends nothing itself when it does this.</p>
+
+<h2>Usage data (optional, off by default)</h2>
+<p>Settings has a switch "Share usage data". It is OFF until you turn it on. While it is off, nothing is sent and the analytics tool is not started. When it is on, the app sends these events to PostHog, a usage-analytics service whose servers for this app are in the United States (us.i.posthog.com):</p>
+<table>
+<tr><th>Event</th><th>When</th><th>Details sent</th></tr>
+<tr><td>app_open</td><td>The app starts</td><td>none</td></tr>
+<tr><td>screen view</td><td>You move between screens</td><td>the screen name, such as add_home</td></tr>
+<tr><td>add_tag</td><td>A tag was written</td><td>kind (song, instagram, ...)</td></tr>
+<tr><td>scan</td><td>A tag was read</td><td>kind</td></tr>
+<tr><td>open_song</td><td>A scanned song was opened</td><td>kind (the music service)</td></tr>
+<tr><td>error</td><td>A write failed</td><td>an error key such as write-failed</td></tr>
+</table>
+<p>No names, links, song titles, emails or profile addresses are put into events. The app lets only short plain words through.</p>
+<p>The app switches off the PostHog software's device, app, language and time-zone details, so those are not sent. Each event still carries the PostHog library name and version, a random anonymous ID and a random session ID, and the time. PostHog's servers still receive your IP address with every request, as any server does, but the app tells PostHog not to work out your location from it. There is no session replay or screen recording.</p>
+<p><strong>To turn it off:</strong> Settings, switch "Share usage data" off. The app stops sending at once.</p>
+
+<h2>What the app does not do</h2>
+<ul>
+<li>No accounts and no sign-in.</li>
+<li>No tag locking or cloning.</li>
+<li>The app blocks the Android storage and draw-over-other-apps permissions.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<p>Data on your phone: clear the app's data or uninstall the app. Usage data in PostHog is stored under a random ID, not your name or email, and the app does not show you that ID, so we may not be able to tell which events are yours. Switching "Share usage data" off stops new events. To ask us to delete usage data anyway, write to <a href="mailto:fulaylab@gmail.com">fulaylab@gmail.com</a>. Lookups in the table above go to those sites directly; we keep no copy.</p>
+
+<h2>Changes</h2>
+<p>If this changes, the effective date above changes too.</p>
+
+</body>
+</html>
